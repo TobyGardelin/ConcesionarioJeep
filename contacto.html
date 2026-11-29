@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="./estilos.css"/>
+</head>
+<body>
+    <header class="destacado">
+        <h1>Contacto</h1>
+    </header>
+     <nav class="menu">
+            <ul>
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./informacion.html">Información</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+         <main>
+          <h2>¡Comunicate con nosotros!</h2>
+          <form>
+            <p>Introduce tus datos y contactaremos contigo</p>
+            <input type="text" placeholder="Nombre y apellido"/>
+          <input type="text" placeholder="Teléfono móvil"/>
+          <input type="text" placeholder="Correo electrónico"/>
+          <p>¿En cual modelo estas interesado?</p>
+          <select>
+            <!--PARA DUPLICAR: Shift+Option+flecha abajo-->
+            <option>Jeep Avenger</option>
+            <option>Jeep Compass</option>
+            <option>Jeep Gladiator</option>
+            <option>Jeep Grand Cherokee</option>
+            <option>Jeep Renegade</option>
+            <option>Jeep Wrangler</option>
+          </select>
+          <p>¿De qué forma prefieres que contactemos contigo?</p>
+          <!--input type="radio" name="contacto" es un boton de opción-->
+          <input type="radio" name="contacto"> Teléfono
+          <input type="radio" name="contacto"> Correo electrónico
+          <button type="submit" class="btn enviar">Enviar formulario</button> 
+          </form>  
+         </main>
+         <footer>
+            <p>Concesionario Jeep</p>
+         </footer>
+</body>
+</html>

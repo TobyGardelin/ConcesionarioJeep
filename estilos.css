@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.destacado{
+    background-color: black;
+}
+.destacado h1{
+    color: white;
+    justify-content: center;
+    margin: 0;
+    padding: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 250%;
+    display: flex;
+ 
+}
+.destacado p{
+    color: white;
+    justify-content: center;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+    display: flex;
+    
+}
+.menu{
+    background-color: black;
+    padding: 5px;
+    margin: 0;
+}
+.menu ul{
+    display: flex;
+   list-style: none;
+   gap: 50px;
+   justify-content: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+}
+.menu a{
+    color: white;
+}
+.menu a:hover {
+    color: #f5b400;
+}
+.container {
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+.container p{
+    font-size: larger;
+}
+.contatiner h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.container h3{
+    font-weight: bold;
+    font-size: larger;
+}
+.container li{
+    list-style: none;
+    background-color: #eeeeee;
+    margin: 15px 0;
+    padding: 15px;
+    border-left: 5px solid black;
+    border-radius: 8px;
+}
+.container img{
+    max-width: 300px; 
+    display: block;
+    margin: 10px auto 25px;
+    border-radius: 10px;
+}
+.wrapper{
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px
+}
+.wrapper h2{
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+.wrapper ul{
+    list-style: none;
+    padding: 0;
+}
+.wrapper li{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #eeeeee;
+    margin: 15px 0 5px;
+    padding: 15px;
+    border-left: 5px solid black;
+    border-radius: 8px;
+}
+.wrapper p{
+    font-size: 17px;
+    margin: 0 0 20px;
+    padding: 0 15px;
+}
+main form{
+    width: 70%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
+main form p{
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+main form input[type="text"] {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    font-size: 16px;
+}
+main form select {
+    width: 90%;
+    padding: 10px;
+    font-size: 16px;
+}
+main form input[type="radio"] {
+    margin: 10px;
+}
+main form input::placeholder {
+    color:#777;
+}
+main form input:focus::placeholder {
+    color: transparent;
+}
